@@ -69,6 +69,9 @@ Needs a GPU with OpenGL compute shader support.
 
 ## Performance
 
+Screenshots
+https://tinyurl.com/2wmxnjbk
+
 Max settings will ask your PC some very personal questions. If you see hitches, open the debug window: the hitch detector and the timing graphs show where the time went.
 
 ## License
